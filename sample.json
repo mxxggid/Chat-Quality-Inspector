@@ -1,0 +1,14 @@
+[
+  {
+    "lsid": "A",
+    "waiter": "agent",
+    "customer": "buyer",
+    "msgjson": "buyer 2026-01-01 10:00:00\n能保证明天到吗？\nagent 2026-01-01 10:01:00\n您好，我帮您查一下物流。"
+  },
+  {
+    "lsid": "B",
+    "waiter": "agent",
+    "customer": "buyer",
+    "msgjson": "buyer 2026-01-01 10:00:00\n能保证明天到吗？\nagent 2026-01-01 10:01:00\n保证明天到。"
+  }
+]
